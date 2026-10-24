@@ -211,7 +211,6 @@
       "GitHub",
       "Figma"
     ],
-    "lien": "https://edition2024.smash-arena-event.fr",
     "type": "site vitrine",
     "contexte_resume": "projet de semestre en groupe de 3ème année de BUT",
     "categorie": "fe",
@@ -465,7 +464,6 @@
       "Chart.js",
       "Open Street Map"
     ],
-    "lien": "https://datanalyse.aurelierunser.fr",
     "type": "site web, dataviz",
     "contexte_resume": "épreuve de développement de début de 2ème année de BUT",
     "categorie": "dv",
@@ -485,7 +483,6 @@
   },
   {
     "id": "TikTak",
-    "lien": "https://tiktak.aurelierunser.fr",
     "image_rect": "/projets/TikTak/TikTak_rect.webp",
     "image_card": "/projets/TikTak/TikTak_card.webp",
     "contexte_all_2": [
@@ -530,7 +527,6 @@
     "annee": "Juin 2022",
     "github": "https://github.com/Aurelie-Runser/Rock-en-Stras",
     "video": "/projets/RockEnStras/RockEnStras_video.mp4",
-    "lien": "https://rockenstras.aurelierunser.fr",
     "image_card": "/projets/RockEnStras/RockEnStras_card.webp",
     "image_rect": "/projets/RockEnStras/RockEnStras_rect.webp",
     "categorie": "fs",

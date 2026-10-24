@@ -88,7 +88,7 @@
         
                 <!-- 2eme image -->
                 <div class="h-fit w-full xl:w-1/2 xl:mr-10 my-5 float-left borderAnim">
-                    <video v-if="projet.video" :key="videoKey" :poster="projet.image_rect" controls muted autoplay loop class="aspect-video">
+                    <video v-if="projet.video" :key="videoKey" :poster="projet.image_rect" controls muted autoplay loop>
                         <source :src="projet.video" type="video/mp4">
                         Votre navigateur ne supporte pas la balise vidéo.
                     </video>
