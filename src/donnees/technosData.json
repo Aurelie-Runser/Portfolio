@@ -97,6 +97,12 @@
     "svg": "/technos/GitLab.svg"
   },
   {
+    "id": "Grafana",
+    "svg": "/technos/Grafana.svg",
+    "nom": "Grafana",
+    "niv": 4
+  },
+  {
     "id": "HubSpot",
     "nom": "HubSpot",
     "svg": "/technos/HubSpot.svg"
@@ -105,6 +111,12 @@
     "id": "Illustrator",
     "svg": "/technos/Illustrator.svg",
     "nom": "Illustrator"
+  },
+  {
+    "id": "Jaeger",
+    "svg": "/technos/Jaeger.svg",
+    "nom": "Jaeger",
+    "niv": 4
   },
   {
     "id": "MSSQL",
@@ -166,6 +178,12 @@
     "nom": "Prismic"
   },
   {
+    "id": "Prometheus",
+    "svg": "/technos/Prometheus.svg",
+    "nom": "Prometheus",
+    "niv": 4
+  },
+  {
     "id": "QuasarJs",
     "nom": "Quasar.js",
     "svg": "/technos/Quasar.svg"
@@ -196,6 +214,12 @@
     "nom": "Scss",
     "niv": 1,
     "svg": "/technos/Sass.svg"
+  },
+  {
+    "id": "SonarQube",
+    "nom": "SonarQube",
+    "niv": 4,
+    "svg": "/technos/Sonarqube.svg"
   },
   {
     "id": "Stripe",
@@ -229,6 +253,12 @@
     "nom": "Tailwind",
     "niv": 2,
     "svg": "/technos/Tailwind.svg"
+  },
+  {
+    "id": "TestContainer",
+    "nom": "TestContainer",
+    "niv": 4,
+    "svg": "/technos/TestContainer.svg"
   },
   {
     "id": "ThreeJs",
@@ -274,7 +304,7 @@
     "id": "xUnit",
     "svg": "/technos/xUnit.svg",
     "nom": "xUnit",
-    "niv": 3
+    "niv": 4
   },
   {
     "id": "YoastSEO",

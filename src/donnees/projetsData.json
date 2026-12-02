@@ -19,10 +19,15 @@
       "Swagger",
       "Stripe",
       "xUnit",
+      "TestContainer",
       "MySQL",
       "Docker",
       "GitLab",
-      "Render"
+      "Render",
+      "Grafana",
+      "Prometheus",
+      "Jaeger",
+      "SonarQube"
     ],
     "rapport": "https://drive.google.com/file/d/1QHd3aZn2tVF6avZnsURRoee4jQ4_tcDK/view?usp=sharing ",
     "github": "https://github.com/Aurelie-Runser/BookHotel.git",
@@ -38,6 +43,7 @@
       "Au-delà de son développement fonctionnel, BookHotel met en œuvre différentes pratiques et principes de conception logicielle visant à garantir la qualité du projet : choix d'architecture réfléchis, code propre et maintenable, faible couplage entre les composants, accessibilité et mise en place de mesures de sécurité.",
       "Une attention particulière a également été portée à la qualité et à la fiabilité de l'application, avec l'intégration de plusieurs types de tests automatisés : tests unitaires, tests d'intégration et tests de performance.",
       "Enfin, Docker a été utilisé pour faciliter le travail collaboratif, uniformiser les environnements de développement et mettre en place un processus de déploiement automatisé. Initialement hébergé sur GitLab, le projet bénéficiait également de son système d'intégration et de déploiement continus (CI/CD).",
+      "Un dispositif de monitoring a également été mis en place afin d'expérimenter le suivi des logs et la détection de comportements anormaux au sein de l'application.",
       "Pour davantage de détails sur les choix techniques et architecturaux, ainsi que sur les raisons qui les ont motivés, je vous invite à consulter mon rapport de fin d'études, dans lequel chaque décision est expliquée et justifiée ou écouter la vidéo."
     ]
   },
