@@ -15,19 +15,7 @@
                 </div>
     
                 <p class="perso_text">
-                    <span class="guillement_1">"</span>Minutieuse et sérieuse, je me suis épanouie dans la formation MMI,
-                    Métiers du Multimédia et de l'Internet, à l'IUT de Montbéliard, durant 3 ans.
-                    <strong class="text-cyan-400">J'en suis sortie diplômée, 2<sup class="text-sm">ème</sup> de promo et majore de mon parcours</strong>, Développement Web et Dispositifs Interactifs.
-    
-                    <span class="block py-2"></span>
-    
-                    Je code beaucoup, ai réalisé de nombreux projets, et cela ne cesse de me passionner, me donnant
-                    <strong class="text-fuchsia-500">
-                        l'envie de toujours découvrir de nouvelles façons de développer
-                    </strong>
-                    des sites web, de nouvelles fonctionnalités et animations.
-                
-                    <span class="block py-2"></span>
+                    <span class="guillement_1">"</span>
     
                     <strong class="text-cyan-400">
                         Je mets un point d'honneur à respecter au mieux les attentes qui me sont données</strong>,
@@ -45,15 +33,15 @@
                     <span class="guillement_2">"</span>
                 </div>
         
-                <!-- Bouton pour télécharger mon CV-->
+                <!-- Bouton pour CV-->
                 <div class="block mt-8 w-full">
                     <p class="perso_text block">
-                        Si vous voulez en être, n'hésitez à me contacter et à consulter mon CV.
+                        Si vous voulez en être, n'hésitez à  <a href="/#id_contact">me contacter</a> et à consulter mon CV.
                     </p>
         
                     <a target="_blank" href="https://drive.google.com/drive/folders/1wbf5tLZU1f4blTsYob3HGBV2Mzv_Z10V?usp=sharing">
                         <monBouton class="mx-auto mt-10">
-                            Télécharger mon CV
+                            Consulter mon CV
                         </monBouton>
                     </a>
                 </div>
