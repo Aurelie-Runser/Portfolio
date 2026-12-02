@@ -1,5 +1,23 @@
 [
   {
+    "id": "HTML",
+    "nom": "HTML 5",
+    "niv": 1,
+    "svg": "/technos/HTML.svg"
+  },
+  {
+    "id": "CSS",
+    "svg": "/technos/CSS.svg",
+    "nom": "CSS 3",
+    "niv": 1
+  },
+  {
+    "id": "JavaScript",
+    "nom": "JavaScript",
+    "niv": 1,
+    "svg": "/technos/JavaScript.svg"
+  },
+  {
     "id": "AdonisJs",
     "nom": "Adonis.js",
     "svg": "/technos/AdonisJs.svg"
@@ -15,16 +33,10 @@
     "svg": "/technos/Blender.svg"
   },
   {
-    "id": "CSS",
-    "svg": "/technos/CSS.svg",
-    "nom": "CSS 3",
-    "niv": 1
-  },
-  {
     "id": "Csharp",
     "svg": "/technos/Csharp.svg",
     "nom": "C#",
-    "niv": 3
+    "niv": 2
   },
   {
     "id": "Challonge",
@@ -45,7 +57,7 @@
     "id": "Docker",
     "svg": "/technos/Docker.svg",
     "nom": "Docker",
-    "niv": 3
+    "niv": 2
   },
   {
     "id": "Elementor",
@@ -81,14 +93,8 @@
   {
     "id": "GitLab",
     "nom": "GitLab",
-    "niv": 4,
+    "niv": 3,
     "svg": "/technos/GitLab.svg"
-  },
-  {
-    "id": "HTML",
-    "nom": "HTML 5",
-    "niv": 1,
-    "svg": "/technos/HTML.svg"
   },
   {
     "id": "HubSpot",
@@ -101,19 +107,12 @@
     "nom": "Illustrator"
   },
   {
-    "id": "JavaScript",
-    "nom": "JavaScript",
-    "niv": 1,
-    "svg": "/technos/JavaScript.svg"
-  },
-  {
     "id": "MSSQL",
     "svg": "/technos/MSSQL.svg",
     "nom": "MSSQL"
   },
   {
     "id": "MySQL",
-    "niv": 2,
     "svg": "/technos/MySQL.svg",
     "nom": "MySQL"
   },
@@ -126,8 +125,7 @@
   {
     "id": "NuxtJs",
     "nom": "Nuxt.js",
-    "svg": "/technos/Nuxt.svg",
-    "niv": 1
+    "svg": "/technos/Nuxt.svg"
   },
   {
     "id": "OpenStreetMap",
@@ -143,7 +141,7 @@
     "id": "PHP",
     "nom": "PHP",
     "svg": "/technos/PHP.svg",
-    "niv": 4
+    "niv": 3
   },
   {
     "id": "Pinia",
@@ -179,13 +177,17 @@
     "nom": "React"
   },
   {
+    "id": "Render",
+    "svg": "/technos/Render.svg",
+    "nom": "Render"
+  },
+  {
     "id": "SQL",
     "nom": "SQL",
     "svg": "/technos/SQL.svg"
   },
   {
     "id": "SQLite",
-    "niv": 2,
     "nom": "SQLite",
     "svg": "/technos/SQLite.svg"
   },
@@ -196,9 +198,20 @@
     "svg": "/technos/Sass.svg"
   },
   {
+    "id": "Stripe",
+    "svg": "/technos/Stripe.svg",
+    "nom": "Stripe"
+  },
+  {
     "id": "Supabase",
     "nom": "Supabase",
     "svg": "/technos/Supabase.svg"
+  },
+  {
+    "id": "Swagger",
+    "svg": "/technos/Swagger.svg",
+    "nom": "Swagger",
+    "niv": 3
   },
   {
     "id": "Swiper",
@@ -230,6 +243,12 @@
     "niv": 3
   },
   {
+    "id": "Vitest",
+    "svg": "/technos/Vitest.svg",
+    "nom": "Vitest",
+    "niv": 4
+  },
+  {
     "id": "VueJs",
     "svg": "/technos/VueJs.svg",
     "nom": "Vue.js",
@@ -248,8 +267,14 @@
   {
     "id": "WordPress",
     "svg": "/technos/WordPress.svg",
-    "niv": 4,
+    "niv": 3,
     "nom": "WordPress"
+  },
+  {
+    "id": "xUnit",
+    "svg": "/technos/xUnit.svg",
+    "nom": "xUnit",
+    "niv": 3
   },
   {
     "id": "YoastSEO",

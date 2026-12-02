@@ -1,5 +1,47 @@
 [
   {
+    "id": "BookHotel",
+    "genre": "scolaire",
+    "categorie": "fs",
+    "type": "site de réservation de chambres d'hôtel",
+    "contexte_resume": "projet pour apprendre les bonnes pratiques de développement",
+    "image_card": "/projets/BookHotel/BookHotel_card.avif",
+    "image_rect": "/projets/BookHotel/BookHotel_rect.avif",
+    "video": "/projets/BookHotel/BookHotel_video.mp4",
+    "outils": [
+      "Vue.js",
+      "TypeScript",
+      "Tailwind",
+      "Chart.js",
+      "Axios",
+      "Vitest",
+      "C#",
+      "Swagger",
+      "Stripe",
+      "xUnit",
+      "MySQL",
+      "Docker",
+      "GitLab",
+      "Render"
+    ],
+    "rapport": "https://drive.google.com/file/d/1QHd3aZn2tVF6avZnsURRoee4jQ4_tcDK/view?usp=sharing ",
+    "github": "https://github.com/Aurelie-Runser/BookHotel.git",
+    "annee_resume": 2026,
+    "annee": "Octobre 2025 - Mai 2026",
+    "titre": "Book Hotel",
+    "contexte_all": [
+      "BookHotel est un projet scolaire développé sur plusieurs mois par une équipe de trois développeurs. Initialement réalisé dans un cadre collaboratif, il a ensuite été repris, enrichi et finalisé dans le cadre de mon projet de fin de mastère.",
+      "Il consiste en un site où les utilisateurs peuvent réserver des chambres d’hôtel. D’autres utilisateurs, ayant un rôle de responsable, peuvent administrer le site, pour modifier les chambres et suivre les statistiques de réservation de l’hôtel et les télécharger au format csv."
+    ],
+    "contexte_all_2": [
+      "Ce projet m'a permis d'approfondir mes compétences sur Vue.js et TypeScript, tout en mettant en pratique l'ensemble des connaissances acquises en C# et me faisant découvrir l’API du moyen de payement Stripe.",
+      "Au-delà de son développement fonctionnel, BookHotel met en œuvre différentes pratiques et principes de conception logicielle visant à garantir la qualité du projet : choix d'architecture réfléchis, code propre et maintenable, faible couplage entre les composants, accessibilité et mise en place de mesures de sécurité.",
+      "Une attention particulière a également été portée à la qualité et à la fiabilité de l'application, avec l'intégration de plusieurs types de tests automatisés : tests unitaires, tests d'intégration et tests de performance.",
+      "Enfin, Docker a été utilisé pour faciliter le travail collaboratif, uniformiser les environnements de développement et mettre en place un processus de déploiement automatisé. Initialement hébergé sur GitLab, le projet bénéficiait également de son système d'intégration et de déploiement continus (CI/CD).",
+      "Pour davantage de détails sur les choix techniques et architecturaux, ainsi que sur les raisons qui les ont motivés, je vous invite à consulter mon rapport de fin d'études, dans lequel chaque décision est expliquée et justifiée ou écouter la vidéo."
+    ]
+  },
+  {
     "id": "RestaurantFOODReact",
     "genre": "perso",
     "contexte_resume": "projet personnel pour apprendre les bases de React",
@@ -323,7 +365,7 @@
       "Une attention particulière a été portée sur le responsive, pour que le site soit toujours parfaitement accessible sur tous les supports.",
       "Afin de toujours être à jour, j’ai créé un back-office, une interface privée pour que les gérants puissent mettre à jour leurs produits, leurs services et leurs horaires."
     ],
-    "categorie": "fs",
+    "categorie": "fe",
     "contexte_resume": "site vitrine réalisé en travail d’été",
     "annee_resume": 2023
   },
@@ -502,7 +544,7 @@
       "Sujet d’un examen de début de 2ème année de BUT MMI à Montbéliard d’une durée de 4 jours, dont 2 consacrés au développement.",
       "Nous avions pour objectif de déterminer des points-clés de communication, le design et le développement de la marque fictive Tik●Tak, une marque de montre connectée “raffiné, minimaliste et épuré”."
     ],
-    "categorie": "fs",
+    "categorie": "fe",
     "type": "site web",
     "contexte_resume": "épreuve de développement de début de 2ème année de BUT",
     "github": "https://github.com/Aurelie-Runser/Tik-Tak",
@@ -529,7 +571,7 @@
     "video": "/projets/RockEnStras/RockEnStras_video.mp4",
     "image_card": "/projets/RockEnStras/RockEnStras_card.webp",
     "image_rect": "/projets/RockEnStras/RockEnStras_rect.webp",
-    "categorie": "fs",
+    "categorie": "fe",
     "titre": "Rock en Stras'",
     "outils": ["Vue.js", "Tailwind", "FireBase", "Illustrator", "Figma"],
     "contexte_all": [
